@@ -1,0 +1,5 @@
+{
+  "name": "Physical World Grounding Expert",
+  "description": "An application that prevents engineering failures by calculating real-world physics constraints for hardware ideas, highlighting where toy-grade components would be insufficient.",
+  "requestFramePermissions": []
+}
